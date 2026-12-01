@@ -3,7 +3,7 @@
 
 Follow along on Instagram: [@Sweet_Cheezus_Crust](https://www.instagram.com/sweet_cheezus_crust/)
 
-87 pressed and cold sandwiches, all built from the same simple formula, plus the house spreads and press technique that make them work. Pick a recipe, or mix parts from the pantry lists and build your own.
+88 pressed and cold sandwiches, all built from the same simple formula, plus the house spreads and press technique that make them work. Pick a recipe, or mix parts from the pantry lists and build your own.
 
 ---
 
@@ -351,6 +351,10 @@ Sourdough · Feta + mozzarella · Artichoke hearts, Sicilian-spiced tomatoes, re
 
 **Chipotle Garden** · 🌶🌶 Medium
 Roll · Havarti + Laughing Cow · Roasted red peppers, cucumber, grilled white onion · Chipotle mayo · *Add:* avocado, lettuce
+
+**Seoul Garden** · 🌶 Mild
+Sourdough · Muenster · Grilled orange bell pepper slab, grilled onion · Gochujang garlic aioli
+*Cut the pepper into one wide, flat slab so it lies flat in the press and stays juicy. Grill the onion in thick rings. Muenster melts smooth and cools the gochujang.*
 
 **Asiago-Style Mushroom** · 🌶 Mild
 Texas toast · Medium white cheddar · Sautéed mushrooms, spring onion · Chili flake butter

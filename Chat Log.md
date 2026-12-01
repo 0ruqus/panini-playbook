@@ -223,3 +223,7 @@
 
 ## 2026-12-01 — House spreads start closed
 - Chipotle Aioli was open on load; every house spread recipe now starts closed. Links to a spread still open it.
+
+## 2026-12-01 — Seoul Garden
+- New Vegetarian card from the user's build: grilled orange bell pepper slab, grilled onion, gochujang garlic aioli, Muenster. Bread not given, so sourdough. 🌶 Mild. Now 88 recipes.
+- Checked first: no vegetarian card uses gochujang or a grilled pepper slab; nearest are Bulgogi Cheesesteak (beef, same peppers/onions/gochujang mayo) and Chipotle Garden.
