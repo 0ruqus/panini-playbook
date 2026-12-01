@@ -213,3 +213,10 @@
 - Cards sorted by fewest other ingredients, each with "also needs …". No hidden tiers.
 - Pill counts update to how many of the current matches use each ingredient; pills with no matches grey out.
 - Dropped the "Add from Got it" button (match-all on a whole fridge would show nothing) and the repeated intro line when no picks.
+
+## 2026-12-01 — Last night's three sandwiches
+- Reviewed against the collection: one new, two folded into existing cards.
+- **New: Cracklin' Cali Chicken** (Recipes, Chicken, 🌶🌶 Medium): jalapeño sourdough · Muenster + provolone · Cali-rub air-fryer chicken, bacon, crisped chicken skin crumble · chipotle spread. Now 87 recipes.
+- **Garlic Chicken Bacon**: bacon is crumbled; added the chili crunch audible (chili crunch mayo + PBR beer onions).
+- **Jam n' Ham** upgraded to the full build: Swiss + Gruyère, ham, PBR beer onions, apple jalapeño jelly; Havarti + spicy jam kept as the lighter version.
+- Chili crunch added to the ingredient list and the Hot sauce spread filter; "Chipotle spread" counts as chipotle aioli; jalapeño bread doesn't count as jalapeño.

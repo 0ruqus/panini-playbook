@@ -3,7 +3,7 @@
 
 Follow along on Instagram: [@Sweet_Cheezus_Crust](https://www.instagram.com/sweet_cheezus_crust/)
 
-86 pressed and cold sandwiches, all built from the same simple formula, plus the house spreads and press technique that make them work. Pick a recipe, or mix parts from the pantry lists and build your own.
+87 pressed and cold sandwiches, all built from the same simple formula, plus the house spreads and press technique that make them work. Pick a recipe, or mix parts from the pantry lists and build your own.
 
 ---
 
@@ -139,8 +139,8 @@ Texas toast · Mozzarella + Parmesan · Grilled sliced ham, grilled pineapple, b
 *Grill the ham and pineapple first so the pineapple caramelizes. Bacon is optional. Marinara is too wet to press, so it goes on the side for dipping; a thin layer of tomato paste inside gives the tomato flavor.*
 
 **Jam n' Ham** · 🌶 Mild
-Sourdough · Havarti · Ham · Spicy jam
-*Creamy Havarti cools the spicy jam. Swiss works too.*
+Sourdough · Swiss + Gruyère (or Havarti for a lighter one) · Ham, [PBR beer-caramelized onions](#pbr-beer-caramelized-onions) · Apple jalapeño jelly
+*First made the full way Nov 2026: Swiss and Gruyère with beer onions and apple jalapeño jelly for sweet heat. For the lighter original, use Havarti and any spicy jam.*
 
 **Cuban**
 Cuban bread or a hoagie roll · Swiss · Roast pork, sliced ham, pickles · Yellow mustard
@@ -253,7 +253,8 @@ Focaccia · Feta · Pounded, seared chicken breast, sun-dried tomatoes · Basil 
 Sourdough · Monterey Jack · Costco chipotle chicken, sautéed onions, jarred sliced chipotles · Apple jalapeño jelly · **Fry spread:** butter
 
 **Garlic Chicken Bacon**
-Sourdough · Provolone · Rotisserie chicken, sautéed onions, bacon · Garlic aioli · **Fry spread:** butter
+Sourdough · Provolone · Rotisserie chicken, sautéed onions, crumbled bacon · Garlic aioli · **Fry spread:** butter
+*Chili crunch audible, first made Nov 2026: swap the garlic aioli for chili crunch mayo and the sautéed onions for PBR beer-caramelized onions.*
 
 **Cali Black Bean Chicken**
 Bolillo or sourdough · Monterey Jack + queso fresco · Cali-rub air-fryer chicken, roasted red peppers · Black bean and onion paste
@@ -277,6 +278,10 @@ Sourdough · Provolone + pepper jack, grilled right on the press before assembly
 **Chicken Bacon Valentina** · 🌶 Mild
 Sourdough · Provolone + pepper jack · Chicken, bacon · Valentina hot sauce
 *First made Nov 2026: chicken, provolone, pepper jack and bacon with Valentina. Valentina is a vinegary Mexican hot sauce with more flavor than burn. Drizzle it on the chicken, not the bread, so it doesn't soak through.*
+
+**Cracklin' Cali Chicken** · 🌶🌶 Medium
+Jalapeño sourdough · Muenster + provolone · Cali-rub air-fryer chicken, bacon, crisped chicken skin crumble · Chipotle spread
+*First made Nov 2026. Crisp the chicken skin in the air fryer or a dry pan until it shatters, then crumble it over the chicken like bacon bits. Muenster melts smooth and the provolone gives the pull.*
 
 ### Beef
 
