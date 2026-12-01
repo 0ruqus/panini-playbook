@@ -220,3 +220,6 @@
 - **Garlic Chicken Bacon**: bacon is crumbled; added the chili crunch audible (chili crunch mayo + PBR beer onions).
 - **Jam n' Ham** upgraded to the full build: Swiss + Gruyère, ham, PBR beer onions, apple jalapeño jelly; Havarti + spicy jam kept as the lighter version.
 - Chili crunch added to the ingredient list and the Hot sauce spread filter; "Chipotle spread" counts as chipotle aioli; jalapeño bread doesn't count as jalapeño.
+
+## 2026-12-01 — House spreads start closed
+- Chipotle Aioli was open on load; every house spread recipe now starts closed. Links to a spread still open it.
