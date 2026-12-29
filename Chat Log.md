@@ -247,3 +247,9 @@
 - Now six standalone cards in Recipes with the user's exact names and ingredient lists: **Korean Spam**, **Roast Beef**, **Ham and Swiss**, **Genoa Salami**, **Brie and Fig**, **Blueberry Lemon** (that card already had this name and keeps the merged build).
 - Undid the merges on Ham + Swiss, Slider-Style, Genoa Parm Crust and Fig & Caramelized Onion (back to their earlier versions). Removed Korean Spam and Roast Beef Reuben from Test Kitchen.
 - Now 96 recipes, 31 Test Kitchen ideas. "Parmesan crust" counts for the bread filter, not as Parmesan cheese.
+
+## 2026-12-28 — Friends' night loaded into Cook Night
+- Cook Night now holds 6 picks (was 4).
+- A link can load a night: `?plan=Name|Name|...#cook-night` sets the picks (replacing any current ones) and opens the tab.
+- Friends' night link: https://0ruqus.github.io/panini-playbook/?plan=Korean%20Spam%7CRoast%20Beef%7CHam%20and%20Swiss%7CGenoa%20Salami%7CBrie%20and%20Fig%7CBlueberry%20Lemon#cook-night
+- Tested locally: all six load, 31 items on the shopping list, Blueberry Lemon pressed last; heads-up flags Ty on the kraut (Roast Beef) and brown mustard (Ham and Swiss).
