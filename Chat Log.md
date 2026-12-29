@@ -235,3 +235,9 @@
 - **Merged: Jam n' Ham** got a pepper jack audible (pepper jack, fresh white onion, pepper jelly, Parmesan-crusted bread).
 - **Merged: Roast Beef + Provolone** got the bare version (roast beef, provolone, grilled onions).
 - Now 91 recipes. Added a "Parmesan crust" bread filter chip and a Bacon jelly ingredient; Parmesan-crusted bread no longer counts as Parmesan cheese.
+
+## 2026-12-28 — Six builds for a friends' cook night
+- **New in Test Kitchen** (not made yet): **Korean Spam** (Brie, crisp Spam, seared kimchi, fried egg, gochujang maple sauce, scallions, sesame) and **Roast Beef Reuben** (Parmesan crust, pepper jack, roast beef, roasted red peppers, kraut, horseradish mayo with caraway).
+- **Merged:** Ham + Swiss, Slider-Style got a giardiniera-relish audible; Genoa Parm Crust got its mozzarella/feta/hot honey version; Fig & Caramelized Onion got its fuller version (prosciutto, walnuts, thyme, balsamic); Blueberry Lemon got the quick jam, honey, flaky salt and pepper, basil.
+- **Removed:** Test Kitchen's Blueberry Brie, folded into Blueberry Lemon (scores and picks carry over).
+- Recipes stay at 91; Test Kitchen is now 33. Added Horseradish to the ingredient picker.
