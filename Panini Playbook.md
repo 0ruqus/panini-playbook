@@ -3,7 +3,7 @@
 
 Follow along on Instagram: [@Sweet_Cheezus_Crust](https://www.instagram.com/sweet_cheezus_crust/)
 
-91 pressed and cold sandwiches, all built from the same simple formula, plus the house spreads and press technique that make them work. Pick a recipe, or mix parts from the pantry lists and build your own.
+96 pressed and cold sandwiches, all built from the same simple formula, plus the house spreads and press technique that make them work. Pick a recipe, or mix parts from the pantry lists and build your own.
 
 ---
 
@@ -128,8 +128,12 @@ Texas toast · Havarti · Ham · Raspberry honey mustard
 Texas toast · Swiss · Ham · Red pepper onion glaze
 
 **Ham + Swiss, Slider-Style** · 🌶 Mild
-Texas toast or Hawaiian bread (or Parmesan-crusted bread) · Swiss and Muenster (brie or Gruyère work too) · Thick-sliced deli ham, bacon, PBR beer-caramelized onions · Beaver spicy brown mustard on one half, or honey Dijon for sweet with no heat · *Add:* thin grilled apple or pear (optional) · **Fry spread:** melted butter with Dijon, Worcestershire, poppy seeds and dried onion
-*First made Nov 2026 with Swiss and Muenster, and the brown mustard on one half only. An amped-up take on the Ham + Swiss card, with party ham slider flavors. Slice the brie cold so it cuts cleanly; the rind can stay on. Brie with ham and honey Dijon is a classic French pairing. Cook the bacon crisp first, and fold the thick ham slices loosely so they heat through. Other directions: dill pickles for a Cuban lean, or a thin layer of raspberry or fig jam. Giardiniera audible (Dec 2026): Parmesan-crusted bread, Swiss or Gruyère, brown mustard, grilled onions, thin raw apple, and giardiniera chopped into a relish. Skip the bacon; the relish brings the crunch and heat.*
+Texas toast or Hawaiian bread · Swiss and Muenster (brie or Gruyère work too) · Thick-sliced deli ham, bacon, PBR beer-caramelized onions · Beaver spicy brown mustard on one half, or honey Dijon for sweet with no heat · *Add:* thin grilled apple or pear (optional) · **Fry spread:** melted butter with Dijon, Worcestershire, poppy seeds and dried onion
+*First made Nov 2026 with Swiss and Muenster, and the brown mustard on one half only. An amped-up take on the Ham + Swiss card, with party ham slider flavors. Slice the brie cold so it cuts cleanly; the rind can stay on. Brie with ham and honey Dijon is a classic French pairing. Cook the bacon crisp first, and fold the thick ham slices loosely so they heat through. Other directions: dill pickles for a Cuban lean, or a thin layer of raspberry or fig jam.*
+
+**Ham and Swiss** · 🌶 Mild
+Parmesan crust · Swiss (or Gruyère) · Ham, giardiniera chopped into a relish, grilled onions, apple thinly sliced · Brown mustard
+*Planned Dec 2026 for a cook night with friends.*
 
 **Goody Monster**
 Sourdough · Smoked gouda + Muenster · Ham · Dijon mustard
@@ -145,6 +149,10 @@ Sourdough · Swiss + Gruyère (or Havarti for a lighter one) · Ham, [PBR beer-c
 **Hog Wild** · 🌶🌶 Medium
 Sourdough · Provolone · Ham dusted with Hot Hawk rub, bacon, [PBR beer-caramelized onions](#pbr-beer-caramelized-onions) · Pepper bacon jelly
 *First made Dec 2026. Ham and bacon twice over: the bacon is in the fill and in the jelly. Dust the rub on the ham, not the bread, so it toasts in the press.*
+
+**Korean Spam** · 🌶 Mild
+Sourdough · Brie · Spam, fried until nearly crisp; kimchi, squeezed dry and seared in the Spam fat; fried egg, over-medium; onion · Gochujang maple sauce with a little rice vinegar, added after frying · *Add:* scallions, toasted sesame seeds
+*Planned Dec 2026 for a cook night with friends. Fry the Spam, then sear the kimchi in its fat. The sauce goes on after frying so the sugar doesn't burn. Fry the egg last, right before pressing.*
 
 **Cuban**
 Cuban bread or a hoagie roll · Swiss · Roast pork, sliced ham, pickles · Yellow mustard
@@ -297,6 +305,10 @@ Jalapeño sourdough · Muenster + provolone · Cali-rub air-fryer chicken, bacon
 Texas toast or rustic baguette · Provolone · Roast beef, onion (white or red, or grilled) · Chipotle mayo, or spicy mustard + mayo · *Add:* cucumber, lettuce
 *Three ways: chipotle mayo on Texas toast for a little kick, spicy mustard and mayo on a rustic baguette for mild, or the bare version (Dec 2026): just roast beef, provolone and grilled onions. Good cold too.*
 
+**Roast Beef** · 🌶 Mild
+Parmesan crust · Pepper jack · Roast beef, roasted red peppers (patted dry), sauerkraut (squeezed dry) · Horseradish mayo, caraway seeds
+*Planned Dec 2026 for a cook night with friends. Reuben-style: the caraway brings the rye flavor. Keep the peppers and kraut dry so the crust stays crisp.*
+
 **Roast Beef & Onion Marmalade**
 Flatbread · Fontina · Roast beef · Onion jam / marmalade · *Add:* baby arugula, fig aioli
 
@@ -324,8 +336,12 @@ French roll · Mozzarella · Meatballs · Tomato paste, spread thin · *Add:* a 
 Sourdough · Provolone · Salami, pepperoni, ham, red onion · Greek dressing · *Add:* tomato
 
 **Genoa Parm Crust**
-Parmesan-crusted bread · Provolone + Parmesan, or fresh mozzarella (patted dry) + feta + Parmesan · Genoa salami; roasted red peppers in the Provolone version · None in the Provolone version; hot honey in the mozzarella version · *Add:* arugula tossed with lemon (mozzarella version)
-*Two versions. First made Dec 2026 with Provolone, Parmesan and roasted red peppers, no spread. The second (Dec 2026, for friends): fresh mozzarella, feta and Parmesan with hot honey, then lemony arugula after the press. Either way the Parmesan-crusted bread does the work a fry spread usually does. Pat the peppers and the mozzarella dry so they don't steam the bread.*
+Parmesan-crusted bread · Provolone + Parmesan · Genoa salami, roasted red peppers · None needed: the roasted red peppers keep it moist
+*First made Dec 2026. The Parmesan-crusted bread does the work a fry spread usually does, so the outside comes out crisp and salty. Pat the peppers dry so they don't steam the bread.*
+
+**Genoa Salami** · 🌶 Mild
+Parmesan crust · Fresh mozzarella (patted dry), feta, Parmesan · Genoa salami · Hot honey · *Add:* arugula with lemon
+*Planned Dec 2026 for a cook night with friends. The arugula goes on after pressing.*
 
 **Gabagool Honey** · 🌶🌶 Medium
 French bread · Mozzarella + Laughing Cow garlic · Capocollo, Genoa salami, pepperoni, roasted jalapeño · Honey · *Add:* Italian sausage · **Fry spread:** butter
@@ -387,8 +403,8 @@ Crusty Italian bread · Fresh mozzarella + ricotta + cream cheese · Balsamic-ro
 Sandwich bread · Aged cheddar · Roasted red peppers · Roasted garlic hummus · *Add:* arugula, tomato · **Fry spread:** butter
 
 **Fig & Caramelized Onion**
-Rustic sourdough · Brie + cream cheese spread · [PBR beer-caramelized onions](#pbr-beer-caramelized-onions) or grilled onions; toasted walnuts and prosciutto in the fuller version · Fig jam, or fig and honey jam · *Add:* arugula, or fresh thyme and a few drops of balsamic glaze
-*Make the onions ahead. They keep about a week in the fridge. Fuller version (Dec 2026, for friends): Brie, prosciutto, fig and honey jam, grilled onions and toasted walnuts, finished after the press with fresh thyme and balsamic glaze. Skip the prosciutto to keep it vegetarian.*
+Rustic sourdough · Brie + cream cheese spread · [PBR beer-caramelized onions](#pbr-beer-caramelized-onions) · Fig jam · *Add:* arugula (optional)
+*Note: make the onions ahead. They keep about a week in the fridge.*
 
 **Pineapple Jalapeño Mushroom** · 🌶🌶 Medium
 Texas toast · Mozzarella · Pineapple, jalapeño, mushrooms · Tomato paste, spread thin · *Dip:* warm marinara (optional)
@@ -398,6 +414,10 @@ Texas toast · Mozzarella · Pineapple, jalapeño, mushrooms · Tomato paste, sp
 
 **Apple & Prosciutto**
 Rustic sourdough · Brie (4 clumps ≈ 2 oz) + provolone · Apple, prosciutto · Apple spice jam
+
+**Brie and Fig**
+Sourdough · Brie · Prosciutto, grilled onions, toasted walnuts · Fig and honey jam · *Add:* fresh thyme, a few drops of balsamic glaze
+*Planned Dec 2026 for a cook night with friends. The thyme and balsamic go on after pressing.*
 
 **Honey Apple Cheddar & Bacon**
 Sourdough · Aged white cheddar + Havarti · Bacon, thyme, Honeycrisp apple · Apple butter + honey · *Add:* tomato, avocado
@@ -694,17 +714,9 @@ Brioche · Ricotta · Raspberries · Lemon curd · **Fry spread:** butter
 **Cowboy Caviar Steak** (Beef) · 🌶 Mild
 Sourdough · Pepper jack · Thin-sliced steak · Chipotle mayo · *Add:* cowboy caviar, avocado
 
-**Roast Beef Reuben** (Beef) · 🌶 Mild
-Parmesan-crusted bread · Pepper jack · Roast beef, roasted red peppers patted dry, sauerkraut squeezed dry · Horseradish mayo with caraway seeds
-*Planned Dec 2026 for friends. A Reuben made with roast beef: the caraway brings the rye flavor that the bread doesn't. Squeeze the kraut and pat the peppers dry so the crust stays crisp.*
-
 **Spam Musubi** (Ham & pork)
 Sourdough · American · Seared Spam, a thin layer of sushi rice pressed flat · Teriyaki glaze · *Add:* furikake
 *Teriyaki leaks, so press it late and go light.*
-
-**Korean Spam** (Ham & pork) · 🌶 Mild
-Sourdough · Brie · Spam fried until nearly crisp, kimchi squeezed dry and seared in the Spam fat, fried egg (over-medium), onion · Gochujang maple sauce with a little rice vinegar · *Add:* scallions, toasted sesame seeds
-*Planned Dec 2026 for friends. Fry the Spam first, then sear the kimchi in its fat. Toss the Spam in the gochujang maple sauce after frying, not before, so the sugar doesn't burn. Fry the egg last, right before pressing, so the yolk stays jammy.*
 
 **Korean Corn Cheese** (Vegetarian)
 Texas toast · Mozzarella · Corn, green onion, a pinch of sugar · Kewpie mayo

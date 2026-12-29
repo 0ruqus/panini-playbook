@@ -241,3 +241,9 @@
 - **Merged:** Ham + Swiss, Slider-Style got a giardiniera-relish audible; Genoa Parm Crust got its mozzarella/feta/hot honey version; Fig & Caramelized Onion got its fuller version (prosciutto, walnuts, thyme, balsamic); Blueberry Lemon got the quick jam, honey, flaky salt and pepper, basil.
 - **Removed:** Test Kitchen's Blueberry Brie, folded into Blueberry Lemon (scores and picks carry over).
 - Recipes stay at 91; Test Kitchen is now 33. Added Horseradish to the ingredient picker.
+
+## 2026-12-28 — Friends' night cards renamed as the user had them
+- User couldn't find them: Test Kitchen isn't covered by the Recipes search, and four were buried as variations on other cards.
+- Now six standalone cards in Recipes with the user's exact names and ingredient lists: **Korean Spam**, **Roast Beef**, **Ham and Swiss**, **Genoa Salami**, **Brie and Fig**, **Blueberry Lemon** (that card already had this name and keeps the merged build).
+- Undid the merges on Ham + Swiss, Slider-Style, Genoa Parm Crust and Fig & Caramelized Onion (back to their earlier versions). Removed Korean Spam and Roast Beef Reuben from Test Kitchen.
+- Now 96 recipes, 31 Test Kitchen ideas. "Parmesan crust" counts for the bread filter, not as Parmesan cheese.
