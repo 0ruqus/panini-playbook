@@ -3,7 +3,7 @@
 
 Follow along on Instagram: [@Sweet_Cheezus_Crust](https://www.instagram.com/sweet_cheezus_crust/)
 
-88 pressed and cold sandwiches, all built from the same simple formula, plus the house spreads and press technique that make them work. Pick a recipe, or mix parts from the pantry lists and build your own.
+91 pressed and cold sandwiches, all built from the same simple formula, plus the house spreads and press technique that make them work. Pick a recipe, or mix parts from the pantry lists and build your own.
 
 ---
 
@@ -140,7 +140,11 @@ Texas toast · Mozzarella + Parmesan · Grilled sliced ham, grilled pineapple, b
 
 **Jam n' Ham** · 🌶 Mild
 Sourdough · Swiss + Gruyère (or Havarti for a lighter one) · Ham, [PBR beer-caramelized onions](#pbr-beer-caramelized-onions) · Apple jalapeño jelly
-*First made the full way Nov 2026: Swiss and Gruyère with beer onions and apple jalapeño jelly for sweet heat. For the lighter original, use Havarti and any spicy jam.*
+*First made the full way Nov 2026: Swiss and Gruyère with beer onions and apple jalapeño jelly for sweet heat. Pepper jack audible, Dec 2026: pepper jack, fresh white onion instead of beer onions, and pepper jelly on Parmesan-crusted bread. For the lighter original, use Havarti and any spicy jam.*
+
+**Hog Wild** · 🌶🌶 Medium
+Sourdough · Provolone · Ham dusted with Hot Hawk rub, bacon, [PBR beer-caramelized onions](#pbr-beer-caramelized-onions) · Pepper bacon jelly
+*First made Dec 2026. Ham and bacon twice over: the bacon is in the fill and in the jelly. Dust the rub on the ham, not the bread, so it toasts in the press.*
 
 **Cuban**
 Cuban bread or a hoagie roll · Swiss · Roast pork, sliced ham, pickles · Yellow mustard
@@ -191,6 +195,10 @@ Sourdough · Mozzarella top and bottom · Turkey, red onion · Pesto · *Add:* t
 **Turkey Cranberry Jalapeño** · 🌶🌶 Medium
 Sourdough · Brie · Turkey, jalapeño · Cranberry
 *Brie is the classic with turkey and cranberry, and it softens the jalapeño. Havarti works too.*
+
+**Turkey Valentina** · 🌶🌶 Medium
+Sourdough · Pepper jack · Turkey, pickled jalapeños, fresh white onion · Valentina hot sauce
+*First made Dec 2026. The turkey cousin of Chicken Bacon Valentina. Drizzle the Valentina on the turkey, not the bread, and pat the pickled jalapeños dry.*
 
 **Peppered Turkey Serrano** · 🌶🌶🌶 Hot
 Sourdough · Havarti · Cracked black pepper deli turkey, prosciutto crisped in the press first · Serrano cream cheese aioli (roasted serrano, garlic and lime blended into mayo, then stirred into softened cream cheese) · *Add:* baby arugula, tomato
@@ -286,8 +294,8 @@ Jalapeño sourdough · Muenster + provolone · Cali-rub air-fryer chicken, bacon
 ### Beef
 
 **Roast Beef + Provolone** · 🌶🌶 Medium
-Texas toast or rustic baguette · Provolone · Roast beef, white or red onion · Chipotle mayo, or spicy mustard + mayo · *Add:* cucumber, lettuce
-*Two ways: chipotle mayo on Texas toast for a little kick, or spicy mustard and mayo on a rustic baguette for mild. Good cold too.*
+Texas toast or rustic baguette · Provolone · Roast beef, onion (white or red, or grilled) · Chipotle mayo, or spicy mustard + mayo · *Add:* cucumber, lettuce
+*Three ways: chipotle mayo on Texas toast for a little kick, spicy mustard and mayo on a rustic baguette for mild, or the bare version (Dec 2026): just roast beef, provolone and grilled onions. Good cold too.*
 
 **Roast Beef & Onion Marmalade**
 Flatbread · Fontina · Roast beef · Onion jam / marmalade · *Add:* baby arugula, fig aioli
@@ -314,6 +322,10 @@ French roll · Mozzarella · Meatballs · Tomato paste, spread thin · *Add:* a 
 
 **The Roman**
 Sourdough · Provolone · Salami, pepperoni, ham, red onion · Greek dressing · *Add:* tomato
+
+**Genoa Parm Crust**
+Parmesan-crusted bread · Provolone + Parmesan · Genoa salami, roasted red peppers · None needed: the roasted red peppers keep it moist
+*First made Dec 2026. The Parmesan-crusted bread does the work a fry spread usually does, so the outside comes out crisp and salty. Pat the peppers dry so they don't steam the bread.*
 
 **Gabagool Honey** · 🌶🌶 Medium
 French bread · Mozzarella + Laughing Cow garlic · Capocollo, Genoa salami, pepperoni, roasted jalapeño · Honey · *Add:* Italian sausage · **Fry spread:** butter

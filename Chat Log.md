@@ -227,3 +227,11 @@
 ## 2026-12-01 — Seoul Garden
 - New Vegetarian card from the user's build: grilled orange bell pepper slab, grilled onion, gochujang garlic aioli, Muenster. Bread not given, so sourdough. 🌶 Mild. Now 88 recipes.
 - Checked first: no vegetarian card uses gochujang or a grilled pepper slab; nearest are Bulgogi Cheesesteak (beef, same peppers/onions/gochujang mayo) and Chipotle Garden.
+
+## 2026-12-28 — Five builds from today
+- **New: Genoa Parm Crust** (Italian): Parmesan-crusted bread · Provolone + Parmesan · Genoa salami, roasted red peppers. No spread used.
+- **New: Hog Wild** (Ham & pork, 🌶🌶 Medium): Provolone · ham with Hot Hawk rub (user wrote "Hot Kawk"), bacon, PBR beer onions · pepper bacon jelly.
+- **New: Turkey Valentina** (Turkey, 🌶🌶 Medium): Pepper jack · turkey, pickled jalapeños, fresh white onion · Valentina. Turkey cousin of Chicken Bacon Valentina. Bread not given, so sourdough.
+- **Merged: Jam n' Ham** got a pepper jack audible (pepper jack, fresh white onion, pepper jelly, Parmesan-crusted bread).
+- **Merged: Roast Beef + Provolone** got the bare version (roast beef, provolone, grilled onions).
+- Now 91 recipes. Added a "Parmesan crust" bread filter chip and a Bacon jelly ingredient; Parmesan-crusted bread no longer counts as Parmesan cheese.
