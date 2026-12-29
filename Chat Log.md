@@ -253,3 +253,10 @@
 - A link can load a night: `?plan=Name|Name|...#cook-night` sets the picks (replacing any current ones) and opens the tab.
 - Friends' night link: https://0ruqus.github.io/panini-playbook/?plan=Korean%20Spam%7CRoast%20Beef%7CHam%20and%20Swiss%7CGenoa%20Salami%7CBrie%20and%20Fig%7CBlueberry%20Lemon#cook-night
 - Tested locally: all six load, 31 items on the shopping list, Blueberry Lemon pressed last; heads-up flags Ty on the kraut (Roast Beef) and brown mustard (Ham and Swiss).
+
+## 2026-12-28 — Shopping list gaps fixed
+- The shopping list only lists ingredients the matcher knows. Audited every card's layers: about 95 real ingredients were unknown (blueberries, scallions, walnuts, thyme, lemon, caraway, sesame, rice vinegar, maple, plain onion, brown mustard without "spicy", pastrami, meatballs, capers, etc.).
+- Added them all, plus a new **Pantry & extras** group (nuts, seeds, rubs, chips, crackers, rice, pasta) in the shopping list and the What can I make? picker.
+- Shopping list now also has a **Fry spread (outside)** row (mayo, butter, etc.).
+- Friends' night list went from 31 to 44 items: added blueberries, scallions, onion, lemon, thyme, rice vinegar, maple syrup, brown mustard, caraway, sesame, walnuts, mayo and butter.
+- What's still not listed: prep words ("squeezed dry", "spread thin") and salt and pepper.
