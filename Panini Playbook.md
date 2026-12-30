@@ -432,6 +432,14 @@ White bread · Mozzarella, Monterey Jack or Swiss + Laughing Cow · Fresh bluebe
 **Apple Cranberry**
 Sourdough · Brie · Apple, bacon · Cranberry jam
 
+**Blueberry**
+Rustic sourdough · Brie · Blueberries cooked down to a quick jam · Honey · **Fry spread:** butter
+*Made Dec 28, 2026 for friends. Cook last, because it leaks. Simmer the blueberries for a few minutes until they burst and thicken, then cool them. Season with flaky salt and black pepper before you close it. Butter the outside, not mayo.*
+
+**Blueberry Lemon**
+Rustic sourdough · Brie · Blueberries · [Lemon curd](#lemon-curd), a drizzle of honey and a sprinkle of cinnamon · *Add:* fresh basil, one leaf at most (optional) · **Fry spread:** butter
+*Made Dec 28, 2026 for friends. Cook last, because it leaks. Spread the lemon curd thin, then drizzle the honey and sprinkle the cinnamon over it. Basil note: 4 leaves finely minced overpowered everything, so use one leaf torn small, or skip it.*
+
 ### Dessert
 *Cook these last: they leak hard. Use butter on the outside.*
 
@@ -444,14 +452,6 @@ White bread · None; the Nutella is the glue · Banana · Nutella · Butter outs
 
 **Elvis**
 White bread · None; the peanut butter is the glue · Peanut butter, banana, bacon · Honey drizzle · **Fry spread:** butter
-
-**Blueberry**
-Rustic sourdough · Brie · Blueberries cooked down to a quick jam · Honey · **Fry spread:** butter
-*Made Dec 28, 2026 for friends. Cook last, because it leaks. Simmer the blueberries for a few minutes until they burst and thicken, then cool them. Season with flaky salt and black pepper before you close it. Butter the outside, not mayo.*
-
-**Blueberry Lemon**
-Rustic sourdough · Brie · Blueberries · [Lemon curd](#lemon-curd), a drizzle of honey and a sprinkle of cinnamon · *Add:* fresh basil, one leaf at most (optional) · **Fry spread:** butter
-*Made Dec 28, 2026 for friends. Cook last, because it leaks. Spread the lemon curd thin, then drizzle the honey and sprinkle the cinnamon over it. Basil note: 4 leaves finely minced overpowered everything, so use one leaf torn small, or skip it.*
 
 ### Big & unusual builds
 

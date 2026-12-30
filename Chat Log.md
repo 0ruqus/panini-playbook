@@ -275,3 +275,6 @@
 - **Blueberry** (new): Brie, blueberries cooked to a quick jam, honey, flaky salt and black pepper, butter outside. Takes over the old Test Kitchen Blueberry Brie (its scores and picks now carry to Blueberry).
 - **Blueberry Lemon**: Brie, blueberries, lemon curd with a drizzle of honey and a sprinkle of cinnamon; basil note (one leaf at most).
 - Now 97 recipes. Cinnamon added to the ingredient matcher.
+
+## 2026-12-30 — Blueberry cards moved to Fruit
+- User looked under the Fruit family and didn't see them; Blueberry and Blueberry Lemon were filed under Dessert. Both now in Fruit, right after Apple Cranberry (HTML and Markdown).
