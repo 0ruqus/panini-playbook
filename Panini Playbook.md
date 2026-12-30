@@ -3,7 +3,7 @@
 
 Follow along on Instagram: [@Sweet_Cheezus_Crust](https://www.instagram.com/sweet_cheezus_crust/)
 
-96 pressed and cold sandwiches, all built from the same simple formula, plus the house spreads and press technique that make them work. Pick a recipe, or mix parts from the pantry lists and build your own.
+97 pressed and cold sandwiches, all built from the same simple formula, plus the house spreads and press technique that make them work. Pick a recipe, or mix parts from the pantry lists and build your own.
 
 ---
 
@@ -445,9 +445,13 @@ White bread · None; the Nutella is the glue · Banana · Nutella · Butter outs
 **Elvis**
 White bread · None; the peanut butter is the glue · Peanut butter, banana, bacon · Honey drizzle · **Fry spread:** butter
 
+**Blueberry**
+Rustic sourdough · Brie · Blueberries cooked down to a quick jam · Honey · **Fry spread:** butter
+*Made Dec 28, 2026 for friends. Cook last, because it leaks. Simmer the blueberries for a few minutes until they burst and thicken, then cool them. Season with flaky salt and black pepper before you close it. Butter the outside, not mayo.*
+
 **Blueberry Lemon**
-Rustic sourdough · Brie (spreadable or sliced) · Blueberries cooked down to a quick jam · [Lemon curd](#lemon-curd) (thin layer) and honey · *Add:* fresh basil, one leaf at most (optional); prosciutto (optional) · **Fry spread:** butter
-*Cook last, because it leaks. Simmer the blueberries for a few minutes until they burst and thicken, then cool them. Season with flaky salt and black pepper before you close it. Butter the outside, not mayo. Basil note (Dec 28, 2026): 4 leaves finely minced overpowered everything, so use one leaf torn small, or skip it. Folds in the old Blueberry Brie idea: honey and cracked pepper with the berries.*
+Rustic sourdough · Brie · Blueberries · [Lemon curd](#lemon-curd), a drizzle of honey and a sprinkle of cinnamon · *Add:* fresh basil, one leaf at most (optional) · **Fry spread:** butter
+*Made Dec 28, 2026 for friends. Cook last, because it leaks. Spread the lemon curd thin, then drizzle the honey and sprinkle the cinnamon over it. Basil note: 4 leaves finely minced overpowered everything, so use one leaf torn small, or skip it.*
 
 ### Big & unusual builds
 

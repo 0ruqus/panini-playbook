@@ -269,3 +269,9 @@
 - **Brie and Fig:** a hit. Steamed figs with honey and walnuts as the spread: "this is the way."
 - **Blueberry Lemon:** 4 minced basil leaves overpowered it; basil now "one leaf at most (optional)" with a note.
 - Ingredient matcher: "figs" now counts as fig.
+
+## 2026-12-30 — Blueberry split back into two cards
+- Two blueberry sandwiches were made on Dec 28, but the cards had them as one.
+- **Blueberry** (new): Brie, blueberries cooked to a quick jam, honey, flaky salt and black pepper, butter outside. Takes over the old Test Kitchen Blueberry Brie (its scores and picks now carry to Blueberry).
+- **Blueberry Lemon**: Brie, blueberries, lemon curd with a drizzle of honey and a sprinkle of cinnamon; basil note (one leaf at most).
+- Now 97 recipes. Cinnamon added to the ingredient matcher.
