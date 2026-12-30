@@ -278,3 +278,6 @@
 
 ## 2026-12-30 — Blueberry cards moved to Fruit
 - User looked under the Fruit family and didn't see them; Blueberry and Blueberry Lemon were filed under Dessert. Both now in Fruit, right after Apple Cranberry (HTML and Markdown).
+
+## 2026-12-30 — Genoa Salami leftover move
+- Reheated a leftover Genoa Salami, added fresh basil and dipped it in marinara: "GREAT, it's a move." Card now adds fresh basil and has a warm marinara dip, with the leftover move in the tip.

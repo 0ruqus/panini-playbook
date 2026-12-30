@@ -340,8 +340,8 @@ Parmesan-crusted bread · Provolone + Parmesan · Genoa salami, roasted red pepp
 *First made Dec 2026. The Parmesan-crusted bread does the work a fry spread usually does, so the outside comes out crisp and salty. Pat the peppers dry so they don't steam the bread.*
 
 **Genoa Salami** · 🌶🌶 Medium
-Parmesan crust · Fresh mozzarella (patted dry), feta, Parmesan · Genoa salami, pepperoni, Calabrese salami · Hot honey · *Add:* arugula with lemon
-*Made Dec 28, 2026 for friends. Made with three meats: Genoa salami, pepperoni and spicy Calabrese. The arugula goes on after pressing.*
+Parmesan crust · Fresh mozzarella (patted dry), feta, Parmesan · Genoa salami, pepperoni, Calabrese salami · Hot honey · *Add:* arugula with lemon, fresh basil · *Dip:* warm marinara
+*Made Dec 28, 2026 for friends. Made with three meats: Genoa salami, pepperoni and spicy Calabrese. The arugula goes on after pressing. Leftover move: reheat it, tuck in fresh basil and dip it in warm marinara. It was great.*
 
 **Gabagool Honey** · 🌶🌶 Medium
 French bread · Mozzarella + Laughing Cow garlic · Capocollo, Genoa salami, pepperoni, roasted jalapeño · Honey · *Add:* Italian sausage · **Fry spread:** butter
