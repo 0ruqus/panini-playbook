@@ -260,3 +260,12 @@
 - Shopping list now also has a **Fry spread (outside)** row (mayo, butter, etc.).
 - Friends' night list went from 31 to 44 items: added blueberries, scallions, onion, lemon, thyme, rice vinegar, maple syrup, brown mustard, caraway, sesame, walnuts, mayo and butter.
 - What's still not listed: prep words ("squeezed dry", "spread thin") and salt and pepper.
+
+## 2026-12-29 — Friends' night results (made Dec 28)
+- **Korean Spam:** air-fried Spam tossed in the gochujang sauce; kimchi chopped fine into a relish with a lightly fried egg stirred through, piled on the Spam.
+- **Roast Beef:** horseradish isn't for everyone (too much on the first, none on the second); now "thin layer or none".
+- **Ham and Swiss:** shaved (mandolin) apple couldn't be tasted; card now says thick slices or grilled.
+- **Genoa Salami:** three meats, Genoa, pepperoni and Calabrese; now 🌶🌶 Medium.
+- **Brie and Fig:** a hit. Steamed figs with honey and walnuts as the spread: "this is the way."
+- **Blueberry Lemon:** 4 minced basil leaves overpowered it; basil now "one leaf at most (optional)" with a note.
+- Ingredient matcher: "figs" now counts as fig.
